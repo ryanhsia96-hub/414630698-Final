@@ -1,0 +1,6 @@
+@charset "utf-8";
+section strong div {
+    background-image: url(../images/banner.jpg);
+}
+.jumbotron.text-center.mt-2 .container {
+}
